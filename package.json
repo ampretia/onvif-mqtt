@@ -52,7 +52,7 @@
   },
   "dependencies": {
     "cosmiconfig": "^10.0.1",
-    "mqtt": "^5.16.1",
+    "mqtt": "^5.17.0",
     "onvif": "0.8.3",
     "pino": "^10.4.0",
     "zod": "^4.6.7"
